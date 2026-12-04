@@ -1,7 +1,7 @@
 ---
 title: Privacy Policy
-effectiveDate: 2026-11-25
-lastUpdated: 2026-11-25
+effectiveDate: 2026-12-02
+lastUpdated: 2026-12-02
 brand: Lemma
 brandSlug: lemma
 description: Privacy Policy for Lemma — a LaTeX editor that compiles on your phone. No account and no analytics, crash reports you can turn off; the free version shows ads, Lemma Pro has none.
@@ -10,15 +10,15 @@ versions:
     label: Initial version
   - date: "2026-10-31"
     label: Crash reports (Firebase Crashlytics), which you can turn off in Settings
-  - date: "2026-11-25"
-    label: Optional AI assistant in Lemma Pro, used with your own API key
+  - date: "2026-12-02"
+    label: AI assistant with your own API key (Pro), earlier versions of your files, and more ad placements including optional rewarded ads
 ---
 
 # Privacy Policy for Lemma
 
-_Last updated: November 25, 2026 · Effective: November 25, 2026_
+_Last updated: December 2, 2026 · Effective: December 2, 2026_
 
-This Privacy Policy describes how Lemma ("We", "Us", "Our"), made by Laxmi Solutions, handles your information when you use the Lemma app. In short: **your documents stay on your phone**. Lemma has no account system, no servers of its own that receive your documents, and no analytics. Crash reports, which you can turn off, help us fix bugs (section 2.12). The optional AI assistant in Lemma Pro sends the text you ask it about to the AI provider you connect, and only when you ask (section 2.13). The free version shows ads from Google AdMob (section 2.10); **Lemma Pro has no ads**.
+This Privacy Policy describes how Lemma ("We", "Us", "Our"), made by Laxmi Solutions, handles your information when you use the Lemma app. In short: **your documents stay on your phone**. Lemma has no account system, no servers of its own that receive your documents, and no analytics. Crash reports, which you can turn off, help us fix bugs (section 2.12). If you use the optional AI assistant (Lemma Pro), what you ask it about is sent **directly to the AI provider you connect**, never to us (section 2.13). The free version shows ads from Google AdMob (section 2.10); **Lemma Pro has no ads**.
 
 ---
 
@@ -36,6 +36,8 @@ Lemma is a LaTeX editor for Android. You write documents, and Lemma compiles the
 
 Your projects (`.tex`, `.bib`, images and other files), compiled PDFs and settings are stored **in Lemma's private storage on your phone**. We never receive them. Uninstalling the app or clearing its data removes them, unless you keep them in a projects folder (section 2.11), they are kept in an Android backup (section 2.8), or you sync them (sections 2.4 and 2.5).
 
+Lemma also keeps **earlier versions of your text files** and the last copy of files you delete, so you can go back to them (**History** and **Files → Recently deleted**). They are stored in the app's private storage on your phone, are not synced, uploaded or included in backups, and are removed automatically after 30 days or when they take up too much space. A project you delete waits in **Recently deleted** for 30 days, then is removed.
+
 ### 2.2 Compiling and TeX Packages
 
 Documents are compiled **entirely on your device**. The first time a document uses a TeX package (for example `amsmath`), Lemma downloads that package's files from a TeX package server (the Tectonic project's distribution server, or a mirror operated by us) and keeps them on your device so later compiles work offline. These requests contain only the names of the package files needed; **your document's content is never sent**. Like any web server, the package server can see your IP address and the time of the request.
@@ -44,7 +46,7 @@ You can see and clear downloaded packages in **Settings → Downloads**.
 
 ### 2.3 Downloads Through Google Play
 
-To keep the app small, the offline compiler, the Snap math feature and the software the AI assistant needs to reach AI providers are delivered by **Google Play** as optional downloads, and the app may check Google Play for updates. These downloads are handled by Google Play under [Google's Privacy Policy](https://policies.google.com/privacy).
+To keep the app small, the offline compiler and the Snap math feature are delivered by **Google Play** as optional downloads, and the app may check Google Play for updates. These downloads are handled by Google Play under [Google's Privacy Policy](https://policies.google.com/privacy). The AI assistant's provider libraries are delivered the same way.
 
 ### 2.4 Git (Optional)
 
@@ -68,7 +70,7 @@ Lemma Pro is a one-time purchase through **Google Play Billing**. Google handles
 
 ### 2.8 Android Backup
 
-If Android backup is enabled on your device, Android may back up your projects and settings to your Google account, under Google's terms. Downloaded TeX packages, the Snap model, your Git and Drive credentials, and your AI provider API keys and AI settings are excluded from backups.
+If Android backup is enabled on your device, Android may back up your projects and settings to your Google account, under Google's terms. Downloaded TeX packages, the Snap model, and your Git and Drive credentials are excluded from backups, as are the earlier versions of your files and your AI API keys.
 
 ### 2.9 Ratings
 
@@ -76,7 +78,7 @@ After you have used Lemma for a while, the app may ask Google Play to show its i
 
 ### 2.10 Advertising (Free Version Only)
 
-The free version of Lemma shows ads provided by **Google AdMob**: a banner on the project and template lists, and occasional full-screen ads at natural breaks (for example after closing a document), never while you are writing. **Lemma Pro shows no ads, and the advertising SDK does not run for Pro users.**
+The free version of Lemma shows ads provided by **Google AdMob**: banners on the project and template lists, Settings, Share & sync and while reading the PDF preview; occasional full-screen ads at natural breaks (for example after closing a document, creating or exporting a project, or when you open or return to the app), never while you are writing; and, only if you choose to watch one, a **rewarded ad** that lets you use a Lemma Pro feature once (such as a Pro template). Watching a rewarded ad is always optional. The one-time use it unlocks is recorded **only on your device** and expires after a short time; nothing about it is sent to us. **Lemma Pro shows no ads, and the advertising SDK does not run for Pro users.**
 
 To show, measure and limit ads, Google AdMob collects information from your device, such as your **advertising ID**, IP address, device and app information, and how you interact with ads. This information goes **directly to Google**; we do not receive it, and your documents are never shared with advertisers. Google's use of this data is described in [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites) and [Google's Privacy Policy](https://policies.google.com/privacy).
 
@@ -94,33 +96,19 @@ Google processes crash reports on our behalf under the [Firebase privacy and sec
 
 ### 2.13 AI Assistant (Lemma Pro, Optional)
 
-Lemma Pro includes an optional AI assistant that you can ask to write, change, fix or explain things in the file you are editing, including the errors from a failed compile. It is **off until you set it up**: you choose an AI provider (Anthropic's Claude, OpenAI's ChatGPT, Google's Gemini, or a compatible server whose address you enter) and enter **your own API key** for it. We do not provide AI accounts or keys, and we operate no server between you and the provider.
+The AI assistant works only after **you connect an AI provider with your own API key**: Google (Gemini), OpenAI, Anthropic (Claude), or a compatible server whose address you enter. Lemma has no AI service of its own.
 
-**What is sent, and when.** Nothing is sent until you ask the assistant for something. Each request goes **directly from your device to the provider you chose**, over HTTPS, and contains:
+When you send a request, Lemma sends it **directly from your phone to that provider** over HTTPS. A request contains what you typed, the name and text of the open file (or part of it, for a long file), your cursor line and any selected text, the file's current compile problems, earlier messages of the same conversation, and any image you attach. Nothing is sent until you send a request, and **we never receive your requests or the replies**.
 
-- your API key, so the provider can identify your account;
-- what you asked, and the earlier questions and answers of the same conversation;
-- the file you have open in the editor, with its name, the position of your cursor and the text you have selected. A very large file is sent in part: its preamble and the lines around your cursor and around compile errors;
-- the error messages of the last compile, with the names of the files they are in, and, when you ask about those errors, the end of the compile log;
-- the keys of citations that have no bibliography entry yet, so that entries can be drafted for them when you ask;
-- an image, only when you attach one to your question. You choose it with the Android photo picker; Lemma cannot see your other photos, and sends a reduced-size copy;
-- the name of the AI model you chose.
+The provider handles this data under its own terms and privacy policy, which you accepted when you created your API key; it may keep requests for a time, and depending on your account settings may use them to improve its services. Please check the provider's terms before sending anything confidential.
 
-The other files of your project are not sent. When you enter or change a key, Lemma asks the provider for its list of models, which sends only the key. When you choose a model, Lemma sends it a one-word test message to check that it works with your key. Like any web server, the provider can see your IP address and the time of each request.
-
-**What the provider does with it.** The provider processes your request under **its own terms and privacy policy and your account with it**, including how long it keeps requests and whether it uses them to improve its services. We are not a party to that and cannot see, change or delete it. Please read your provider's policy: [Anthropic](https://www.anthropic.com/legal/privacy), [OpenAI](https://openai.com/policies/privacy-policy/), [Google](https://policies.google.com/privacy). For a custom server, the operator of that server receives the request.
-
-**What we receive.** Nothing. We do not receive your API key, your requests or the answers, and Lemma keeps no history of them: an answer is shown on screen and is gone when you close it, unless you insert it into your document.
-
-**Your API key** is stored **only on your device**, encrypted with a key held in the Android Keystore, is left out of Android backups, and is sent only to the provider it belongs to. You can remove it at any time in **Settings → AI assistant**. Usage is billed by the provider to your account with it.
-
-**Reporting an answer.** Each answer has a **Report this response** option, which opens an email to us in your email app. It contains the provider and model names; anything else, including the answer itself, is included only if you add it.
+Your API keys are stored **only on your device**, encrypted with a key held in the Android Keystore, are sent only to the provider they belong to, and are not included in backups. You can remove a key at any time in **Settings → AI assistant**; to stop the key working altogether, delete it in the provider's console.
 
 ---
 
 ## 3. Permissions
 
-- **Internet and network state** — to download TeX packages, Git and Drive sync, Google Play downloads and purchases, crash reports, ads in the free version, requests you make to your AI provider (section 2.13), and to download the offline compiler only on Wi-Fi.
+- **Internet and network state** — to download TeX packages, Git and Drive sync, Google Play downloads and purchases, requests to the AI provider you connect, crash reports, ads in the free version, and to download the offline compiler only on Wi-Fi.
 - **Advertising ID** (`AD_ID`) — declared by Google's advertising SDK so ads can be measured and limited in the free version (section 2.10).
 
 Lemma opens files and folders only through Android's file and folder pickers, or when you open a file with Lemma from another app, so it can read only what you choose.
@@ -129,19 +117,19 @@ Lemma opens files and folders only through Android's file and folder pickers, or
 
 ## 4. How We Share Information
 
-We do not sell or rent personal information. The only services Lemma communicates with are the ones you use: Google Play (downloads, updates, purchases, ratings), Google Drive (if you enable it), your Git host (if you use Git), the TeX package server (for package files), Firebase Crashlytics (crash reports, unless you turn them off; section 2.12) and, in the free version, Google AdMob (section 2.10), which collects the advertising data described there directly from your device. If you set up the AI assistant, the text you ask it about goes to the AI provider you chose, at your request (section 2.13).
+We do not sell or rent personal information. The only services Lemma communicates with are the ones you use: Google Play (downloads, updates, purchases, ratings), Google Drive (if you enable it), your Git host (if you use Git), the AI provider you connect (if you use the AI assistant; section 2.13), the TeX package server (for package files), Firebase Crashlytics (crash reports, unless you turn them off; section 2.12) and, in the free version, Google AdMob (section 2.10), which collects the advertising data described there directly from your device.
 
 ---
 
 ## 5. Data Retention and Deletion
 
-Everything Lemma stores is on your device or in places you choose. You can delete a project in the app, clear downloaded packages in Settings, remove Git credentials and AI provider API keys in Settings, or clear the app's data or uninstall it to remove everything in the app. Files in your projects folder, and data you pushed to a Git host or synced to Google Drive, stay there until you delete them. Crash reports are deleted by Firebase Crashlytics after 90 days. Text you sent to an AI provider is kept or deleted by that provider under its own policy.
+Everything Lemma stores is on your device or in places you choose. You can delete a project in the app, clear downloaded packages in Settings, remove Git credentials and AI API keys in Settings, or clear the app's data or uninstall it to remove everything in the app. Files in your projects folder, and data you pushed to a Git host or synced to Google Drive, stay there until you delete them. Crash reports are deleted by Firebase Crashlytics after 90 days.
 
 ---
 
 ## 6. Security
 
-Network connections use HTTPS. Git tokens and AI provider API keys are encrypted with keys held in the Android Keystore. Projects are kept in the app's private storage, which other apps cannot read; a projects folder you choose is readable by apps you allow to access it. No method of storage or transmission is 100% secure, but we design Lemma to keep your data on your device.
+Network connections use HTTPS. Git tokens and AI API keys are encrypted with keys held in the Android Keystore. Projects are kept in the app's private storage, which other apps cannot read; a projects folder you choose is readable by apps you allow to access it. No method of storage or transmission is 100% secure, but we design Lemma to keep your data on your device.
 
 ---
 
