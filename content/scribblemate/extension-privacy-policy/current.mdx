@@ -1,16 +1,20 @@
 ---
 title: Chrome Extension Privacy Policy
-effectiveDate: 2026-12-04
-lastUpdated: 2026-12-04
+effectiveDate: 2026-12-09
+lastUpdated: 2026-12-09
 brand: ScribbleMate
 brandSlug: scribblemate
 description: Privacy Policy for the ScribbleMate Chrome extension — what it can access, what stays on your device, and what is never collected.
-versions: []
+versions:
+  - date: "2026-12-04"
+    label: Initial version
+  - date: "2026-12-09"
+    label: Board settings kept in extension storage; welcome page after install and a page after removal
 ---
 
 # Privacy Policy for the ScribbleMate Chrome Extension
 
-_Last updated: December 4, 2026 · Effective: December 4, 2026_
+_Last updated: December 9, 2026 · Effective: December 9, 2026_
 
 This policy covers the **ScribbleMate browser extension** ("Extension") for Google Chrome and other Chromium-based browsers, published by Laxmi Solutions ("we", "us"). The ScribbleMate Android app has its own [Privacy Policy](/scribblemate/privacy-policy).
 
@@ -24,6 +28,8 @@ When you click the ScribbleMate toolbar button (or press its shortcut, Alt+Shift
 
 The Extension does not run on any tab you have not clicked it on, and it does not run in the background on the pages you visit.
 
+**When you install or remove it.** Right after you first install the Extension, it opens a short welcome page on the ScribbleMate website (https://scribble-mate.laxmi.solutions/welcome) that explains how to use it. After you remove it, your browser opens a goodbye page on the same website (/farewell). These are ordinary visits to the ScribbleMate website (see section 4 on analytics); the Extension adds nothing to them that identifies you.
+
 ---
 
 ## 2. Permissions and why they are needed
@@ -33,6 +39,7 @@ The Extension does not run on any tab you have not clicked it on, and it does no
 | activeTab | Gives the Extension access to the current tab **only after you click its button**, so it can place the board there. It does not grant access to any other tab or site. |
 | scripting | Adds the small script that shows the board over the page you clicked it on. |
 | contextMenus | Adds a "Buy me a coffee" item to the toolbar button's right-click menu. |
+| storage | Keeps your board settings (what the mouse wheel does, whether ink follows the page, the hold keys) in the Extension's own storage on your device, so one choice applies on every website. |
 
 The Extension requests no access to your browsing history, bookmarks, cookies, downloads, passwords or other tabs.
 
@@ -44,7 +51,7 @@ The Extension requests no access to your browsing history, bookmarks, cookies, d
 
 **Which page a drawing belongs to.** So that each web page keeps its own drawing, the Extension tells the board the **address of the page** you are drawing on, without its query string or fragment (for example https://example.com/articles/solar), and how far it is scrolled. This is used only inside your browser, to save and reopen the right drawing. Drawings for the **50 most recently used pages** are kept, and older ones are deleted automatically.
 
-**Your preferences.** Tool, colour, size, language and similar settings are saved in your browser.
+**Your preferences.** Tool, colour, size, language and similar settings are saved in your browser. Your board settings for web pages (mouse wheel, ink follows the page, hold keys) are kept in the Extension's own storage on your device. They are never synced or sent to us.
 
 **Snapshots and recordings.** If you use **Snapshot page**, **Magnifier** or **Record the screen**, your browser first asks your permission to capture the tab or screen. If you choose, screen recordings can include your microphone, after a separate browser prompt. The captured images and videos are created in your browser and saved to your device, or copied to your clipboard if you choose Copy. They are never sent to us.
 
@@ -63,7 +70,7 @@ Through the Extension we do **not** collect, receive or store:
 - the addresses of the pages you visit or draw on;
 - your name, email address, account or any other personal information.
 
-**No analytics or ads run in the Extension.** The ScribbleMate website uses Microsoft Clarity analytics when you open it directly, but analytics is switched off when the board is shown inside another page, which includes inside the Extension. The Extension shows no advertisements.
+**No analytics or ads run in the Extension.** The ScribbleMate website uses Microsoft Clarity analytics when you open it directly, which includes the welcome and goodbye pages described in section 1, but analytics is switched off when the board is shown inside another page, which includes inside the Extension. The Extension shows no advertisements.
 
 We do not sell, rent or share user data. We do not use data from the Extension for any purpose other than its single purpose of letting you draw on the page you are viewing, and never to determine creditworthiness or for lending.
 
@@ -79,7 +86,7 @@ As with any website, the hosting provider that serves those files (Netlify) may 
 
 ## 6. "Buy me a coffee"
 
-The right-click menu's **Buy me a coffee** item, and the same link on the ScribbleMate website, opens our tip page on Razorpay in a new tab. Paying is entirely optional and unlocks nothing. If you choose to pay, the [Support Payments Privacy Policy](/laxmi-solutions/privacy-policy) explains what Razorpay shares with us.
+The right-click menu's **Buy me a coffee** item, and the same link on the ScribbleMate website, opens our tip page on Razorpay in a new tab. The link says only where it was clicked (for example, the right-click menu), never who you are or which page you were on. Paying is entirely optional and unlocks nothing. If you choose to pay, the [Support Payments Privacy Policy](/laxmi-solutions/privacy-policy) explains what Razorpay shares with us.
 
 ---
 
