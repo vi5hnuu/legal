@@ -1,0 +1,266 @@
+---
+title: Privacy Policy
+effectiveDate: 2026-12-29
+lastUpdated: 2026-12-29
+brand: OmniLearn
+brandSlug: omnilearn
+description: Privacy Policy for OmniLearn — what the learn-to-code app collects, why, how long we keep it, how children's data is handled, and how to access, export or delete your data.
+versions: []
+---
+
+# Privacy Policy for OmniLearn
+
+_Last updated: December 29, 2026 · Effective: December 29, 2026_
+
+This Privacy Policy explains how **OmniLearn** ("We", "Us", "Our"), a learn-to-code app operated by **Laxmi Solutions**, collects, uses, keeps and protects information when you use the OmniLearn app on Android (and, later, iOS) and the services behind it (together, the "Service").
+
+We have tried to write this in plain language. The short version:
+
+- You can start learning straight away with a **guest account** that holds no personal details.
+- We collect what we need to teach you, save your progress and keep the Service safe — and not much more.
+- We **do not sell** your personal data.
+- Children get extra protection: **no personalised ads**, no Google sign-in, and as little data as possible.
+- You can **delete your account** in the app at any time, and ask us for a copy of your data.
+
+Some features described below — subscriptions, crash diagnostics, first-party usage measurement and the in-app Privacy Centre — are being rolled out and may not be in your version of the app yet. This Policy describes how they work once they are.
+
+---
+
+## 1. Who We Are
+
+OmniLearn is published by **Laxmi Solutions**, which also operates Code Sprout and the shared services OmniLearn relies on: the content service that delivers courses, the account (identity) service, and the sandboxed code-execution service ("judge"). For any privacy question, contact us at [laxmi.solutions.2025@gmail.com](mailto:laxmi.solutions.2025@gmail.com) (see Section 14).
+
+---
+
+## 2. What OmniLearn Is
+
+OmniLearn teaches programming in short lessons made of cards: reading, multiple-choice, reordering lines, predicting output and writing small programs. Courses are downloaded from our content server and cached on your phone. When a card asks you to write code, the code is sent to our judge, which runs it in an isolated sandbox and tells the app whether it passed.
+
+---
+
+## 3. Information We Collect
+
+### 3.1 Your account
+
+**Guest account (automatic).** The first time you open the app while online, we create a guest account for you. A guest account has **no name, email address or other personal details**. It is identified by a random account ID.
+
+To stop abuse (for example, one device creating thousands of accounts) and so that reinstalling the app brings back the same guest progress, a guest account is linked to a **keyed hash (HMAC) of an app-scoped device identifier** — on Android, the identifier the system gives to our app only. We store the hash, **never the raw identifier**, and the hash cannot be used to recognise your device in other companies' apps.
+
+**Device and app check.** When a guest account is created we ask **Google Play Integrity** to confirm that the request comes from a genuine copy of OmniLearn on a genuine Android device. Google returns a verdict to us; we use it only to decide whether to create the account and to fight fraud.
+
+**Signing in (optional).** You can turn your guest account into a full account, so your progress is safe if you change phones:
+
+- **Email and password** — we store your email address and a one-way hash of your password (never the password itself). You may also choose a username.
+- **Sign in with Google** — Google shares your Google-verified email address, name and profile picture. We do not ask Google for anything else. Google sign-in is **not offered to learners who indicate they are under 13**.
+
+Your Laxmi Solutions account is shared with our other learning product, **Code Sprout**: the same account and progress work in both, and deleting it deletes it in both.
+
+### 3.2 Your learning
+
+To teach you and save your progress we keep:
+
+- **Lesson progress** — which lessons and cards you have finished, where to resume, and your course choice.
+- **Answers to cards** — whether each answer was right or wrong. We store the content of an answer **only when it was wrong**, and then only a truncated sample (at most about 8 KB), so we can find confusing cards and fix them.
+- **Code you submit for checking** — sent to the judge to be run against the card's tests. The judge may cache a result for **up to 6 hours** so the same code is not run twice.
+- **XP, streak and review schedule** — your points, how many days in a row you have learned, streak freezes, and when each card should come back for review.
+- **Your time zone** — so your streak and daily goals roll over at **your** local midnight, not ours.
+- **Attempt history** — a log of each lesson session (when it started, how long it took, the outcome of each card). This is kept for **6 months** and then deleted (Section 8).
+
+### 3.3 Your age band (stays on your phone)
+
+When you first open the app we show a **neutral age screen**. The answer is turned into an age band — under 13, 13 to 17, or 18 and over — which the app uses to choose how ads behave (Section 6) and which sign-in options to show. **The age band is stored on your phone and is not sent to our servers.**
+
+### 3.4 Technical information
+
+Our servers keep short-lived technical logs for each request: time, the address requested, response status and timing, a request ID, the app version, and your IP address (used for rate limiting and abuse prevention). We do **not** log your password, your sign-in tokens, or the code you submit in these logs.
+
+**Crash diagnostics.** If the app crashes, it may send a crash report — the app version, device model, operating-system version and the technical details of the error — to a crash-diagnostics provider that meets Google Play's Families requirements. Crash reports are not used for advertising and do not include your name, email address or advertising ID.
+
+**Usage measurement.** To understand whether lessons work (for example, how many learners finish a lesson), the app sends usage events — such as "lesson started" or "lesson finished" — **to our own servers only**. We do **not** use third-party analytics services.
+
+### 3.5 Advertising information
+
+The free version of OmniLearn shows ads through **Google AdMob**. What AdMob receives depends on your age band and your consent choices — see Section 6. The device **advertising ID** is used for personalised ads **only** for learners aged 18 or over **and** only where consent allows.
+
+### 3.6 Purchases
+
+Subscriptions are bought through **Google Play Billing**. Google handles the payment; **we never receive your card or bank details**. Google tells us which subscription you have, its status (active, renewed, cancelled, refunded) and a purchase token, which we keep so we can unlock paid features on your account.
+
+### 3.7 What we do not collect
+
+- No precise location, contacts, photos, microphone or camera.
+- No free-text chat or messaging between learners.
+- No selling or renting of personal data to anyone.
+
+---
+
+## 4. Why We Use It (and our legal bases)
+
+| Purpose | Information used | Legal basis (where GDPR applies) |
+|---|---|---|
+| Create, secure and sign in to your account | Account ID, device-ID hash, Play Integrity verdict, email, password hash, Google profile | Performing our contract with you; legitimate interest in preventing fraud |
+| Teach you and save your progress | Lesson progress, answers, XP, streak, time zone, review schedule | Performing our contract |
+| Check code you write | Code submissions and their results | Performing our contract |
+| Improve courses and fix wrong or confusing cards | Sampled wrong answers, attempt history, usage events | Legitimate interest in improving the Service |
+| Keep the app stable | Crash diagnostics | Legitimate interest in a working app |
+| Show ads that fund the free version | See Section 6 | Contract (non-personalised ads); **consent** (personalised ads) |
+| Provide subscriptions | Purchase status and token from Google Play | Performing our contract; legal obligation (records) |
+| Prevent abuse, rate-limit and protect the Service | IP address, technical logs, device-ID hash | Legitimate interest in security |
+| Comply with the law and answer lawful requests | Records needed for audits and disputes | Legal obligation |
+
+We do not use your data for automated decisions that have legal or similarly significant effects on you.
+
+---
+
+## 5. Who We Share It With
+
+We share information only with service providers who help us run OmniLearn, and only what each one needs:
+
+| Recipient | What they receive | Purpose |
+|---|---|---|
+| **Laxmi Solutions — content service** | Your account ID, progress, answers, attempt history, time zone, usage events | Delivering courses and saving progress |
+| **Laxmi Solutions — identity service** (`ls-judge-auth.laxmi.solutions`) | Account ID, device-ID hash, email, password hash, Google profile, session data | Accounts and sign-in |
+| **Laxmi Solutions — judge** (`runtimes.laxmi.solutions`) | Code you submit and the card's tests | Running code in an isolated sandbox |
+| **Amazon Web Services** | Hosts the services above | Servers and storage in **India (Mumbai, ap-south-1)** |
+| **Google — Play Integrity** | Information about your device and app install needed for the check | Fraud prevention at guest-account creation |
+| **Google — Sign in with Google** | Only if you choose it | Sign-in |
+| **Google — AdMob** and its consent tools | See Section 6 | Ads and consent |
+| **Google — Play Billing** | Your purchase (Google already has your payment details) | Subscriptions |
+| **Crash-diagnostics provider** | Crash reports (Section 3.4) | App stability |
+
+We may also disclose information if the law requires it, to protect the safety of our users or the public, or as part of a merger or sale of the business (in which case this Policy continues to apply to your data).
+
+**We do not sell your personal data**, and we do not share it with data brokers.
+
+---
+
+## 6. Advertising and Age-Appropriate Ads
+
+How ads behave depends on the age band from the age screen (Section 3.3). Until the age screen is answered, **no ad is requested and the ad software is not started**.
+
+| Age band | What you see | Personalisation | Advertising ID |
+|---|---|---|---|
+| **Under 13** | Banner ads only, rated **G** (general audiences), from Google's Families-certified ad network, with **child-directed treatment** | **None** — no personalised or interest-based ads, no remarketing | Not used for ads |
+| **13 to 17** | Ads rated up to **PG**, with treatment for users under the age of consent | **None** — non-personalised ads only | Not used for personalised ads |
+| **18 and over** | Standard ads | Personalised **only if you consent** where consent is required (for example in the EEA, UK and Switzerland, and in US states with privacy laws); otherwise you can opt out | Used for personalised ads only where allowed |
+
+**Non-personalised ads** are chosen from the context of the app, not from a profile of you. Google may still use limited information (such as your IP address and device type) to show, cap and measure ads and to prevent ad fraud.
+
+**Your choices.** Where consent is required, Google's consent form appears before ads load. You can change your choice at any time in **Profile → Privacy choices**. On Android you can also reset or delete your advertising ID in your device settings. Some US state laws treat personalised advertising as "sharing" of personal data; the Privacy choices screen and your device's advertising-ID settings let you opt out.
+
+Google's own policy on how it uses ad data is at [https://policies.google.com/technologies/ads](https://policies.google.com/technologies/ads).
+
+---
+
+## 7. Children
+
+OmniLearn is designed for a **mixed audience aged 8 and over**, including children. We take extra care with young learners and follow the US Children's Online Privacy Protection Act (COPPA), Google Play's Families policy and comparable laws in other countries.
+
+For learners who indicate they are **under 13**:
+
+- They can use the full course with a **guest account that holds no personal details**.
+- **Google sign-in is hidden.**
+- Ads are **non-personalised**, child-directed, **G-rated** and **banner-only** (Section 6). The advertising ID is not used for ads.
+- We collect only what the app needs to work: progress and learning data, the device-ID hash used for fraud prevention and to keep progress across reinstalls, and the technical data in Section 3.4. These are used to run the Service, not to build profiles or for marketing.
+- There is **no free-text chat** and no way for learners to contact each other.
+
+The age band from the age screen stays on the phone (Section 3.3).
+
+**Parents and guardians** can, at any time, ask us to review the information we hold about their child, to delete it, or to stop collecting it, by deleting the account in the app (**Profile → Account → Delete account**) or by emailing us (Section 14). We will verify the request before acting. If you believe a child under 13 has given us an email address or other personal details without your consent, contact us and we will delete them.
+
+---
+
+## 8. How Long We Keep Information (Data Retention Policy)
+
+We keep personal information only as long as we need it for the purpose it was collected, then delete or anonymise it. This retention policy applies to all learners, including children.
+
+| Information | How long we keep it |
+|---|---|
+| **Guest account** (account ID, device-ID hash) and its learning data | Until you delete it, or automatically deleted after a period of inactivity |
+| **Signed-in account** (email, password hash, Google profile, username) | Until you delete your account. After deletion we erase or anonymise it within **30 days** |
+| **Progress summary** (lessons finished, XP, streak, review schedule, time zone) | For the life of the account; deleted with it |
+| **Attempt history**, including sampled wrong answers | **6 months**, then deleted automatically |
+| **Code-check results** cached by the judge | Up to **6 hours** |
+| **Server technical logs** (including IP address) | About **30 days**, then rotated out automatically |
+| **Usage events** sent to our servers | `{{USAGE_EVENT_RETENTION}}` |
+| **Crash reports** | `{{CRASH_REPORT_RETENTION}}` |
+| **Records of account changes and deletions** | **12 months**, so we can handle disputes and investigations |
+| **Purchase records** from Google Play | Up to **2 years**, or longer where tax or accounting law requires |
+| **Data on your phone** (course cache, progress waiting to upload, your age band, settings) | Until you delete your account, sign out, clear the app's data or uninstall the app |
+
+Information may remain in encrypted backups for a short time after deletion until those backups are overwritten.
+
+---
+
+## 9. Your Rights and Choices
+
+Wherever you live, you can:
+
+| Right | How |
+|---|---|
+| **Access and export** a copy of your data | In the app's **Privacy Centre** (where available), or by emailing us. We provide it in a common, machine-readable format |
+| **Correct** inaccurate data | Change it in the app where the app offers that, or email us |
+| **Delete** your account and data | **Profile → Account → Delete account** in the app, or email us if you cannot open the app |
+| **Object** to processing based on legitimate interests, or **restrict** it | Email us |
+| **Withdraw consent** to personalised ads | **Profile → Privacy choices** |
+| **Complain** | Contact us first (Section 14); you can also complain to your local data-protection authority |
+
+Withdrawing consent does not affect processing that happened before. We may ask you to confirm a request from the account (or the email address) it concerns, to stop someone else from getting or deleting your data. We respond within one month, or sooner where the law requires.
+
+### 9.1 Users in the EEA, UK and Switzerland
+
+The **General Data Protection Regulation** (GDPR) and the UK GDPR give you the rights above, including **access and data portability**, **erasure**, and the right to **object** at any time to processing based on legitimate interests. Laxmi Solutions is the controller of your personal data.
+
+### 9.2 Users in India
+
+We process digital personal data in line with India's **Digital Personal Data Protection Act, 2023** (DPDP Act). You have the rights of a Data Principal — access to a summary of your data, correction and erasure, nomination, and grievance redressal — through the contact details in Section 14. If you are not satisfied with our response you may approach the **Data Protection Board of India**.
+
+### 9.3 Users in the United States
+
+We do not sell personal data. See Section 6 for opting out of personalised advertising, and Section 7 for parents' rights under COPPA.
+
+---
+
+## 10. International Transfers
+
+Our servers are in **India**. If you use OmniLearn from another country, your information is transferred to and processed in India, and some providers (such as Google) process it in other countries, including the United States. Where the law requires it — for example, for transfers from the EEA or UK — we rely on appropriate safeguards such as the standard contractual clauses approved by the European Commission and their UK equivalents.
+
+---
+
+## 11. How We Protect Your Data
+
+- All traffic between the app and our servers is encrypted with **HTTPS**.
+- Passwords are stored only as one-way hashes.
+- Sign-in tokens are kept on your phone in storage encrypted with a key held by the Android Keystore, and are excluded from device backups.
+- The raw device identifier is never stored on our servers; only a keyed hash.
+- Code you submit runs in **isolated sandboxes** on our judge, separated from our other systems and from other learners' code.
+- Access to production data is limited to the Laxmi Solutions operations team.
+
+No system is perfectly secure. If a data breach affects you, we will notify you and the relevant authorities as the law requires.
+
+---
+
+## 12. Third-Party Links and Services
+
+Google services used inside the app (Play Integrity, Sign in with Google, AdMob, Play Billing) are governed by [Google's Privacy Policy](https://policies.google.com/privacy). An ad you tap may take you to another website or app with its own privacy policy.
+
+---
+
+## 13. Changes to This Policy
+
+We may update this Policy as the app changes or the law changes. Every version is published at `legal.laxmi.solutions/omnilearn/privacy-policy`, with earlier versions kept under dated links. The "Last updated" date at the top shows when it last changed. If a change is significant, we will tell you in the app before it takes effect, and where the law requires (for example, for new uses of children's data) we will ask for consent again.
+
+---
+
+## 14. Contact Us and Grievance Officer
+
+For questions, requests to exercise your rights, parents' requests, or complaints:
+
+- **Publisher:** Laxmi Solutions
+- **Grievance Officer:** Operator — Laxmi Solutions
+- **Email:** [laxmi.solutions.2025@gmail.com](mailto:laxmi.solutions.2025@gmail.com)
+- **Postal address:** available on written request to the email above
+
+We acknowledge requests within 48 hours and respond within one month (or the shorter time the law requires).
+
+_© 2026 Laxmi Solutions. This Privacy Policy is published under the "OmniLearn" brand at `legal.laxmi.solutions/omnilearn/privacy-policy`._
