@@ -15,6 +15,10 @@ These texts are drafts written from the app's design docs and have **not been re
 ## Facts to confirm or fill in
 
 - `{{USAGE_EVENT_RETENTION}}` and `{{CRASH_REPORT_RETENTION}}` in privacy §8: not decided yet.
-- Idle guest deletion is stated as "after a period of inactivity"; the CMS currently uses 7 days. State the number if it is final.
+- `{{GRIEVANCE_OFFICER_NAME}}` and `{{POSTAL_ADDRESS}}` in privacy §14: to be filled in by the owner.
+- Idle guest deletion is stated as "after a period of inactivity"; the auth service defaults to 7 days (`AUTH_GUEST_EXPIRY_DAYS`, extended on each token refresh), but it is configurable. State the number if it is final.
 - Server region (India, AWS ap-south-1), 30-day log rotation, 30-day deletion window and 12-month audit records are taken from Code Sprout's policy, which runs on the same services.
-- Features described as rolling out: subscriptions, crash diagnostics, first-party usage events, Privacy Centre (data export), Play Integrity at guest creation, in-app content reporting. Update the pages as each ships, and update the Play Data safety form to match.
+- Features described as rolling out: subscriptions and first-party usage events. Crash diagnostics are described conditionally (no crash SDK ships yet). Update the pages as each ships, and update the Play Data safety form to match.
+- Ad networks (privacy §6.1) must match the AdMob mediation adapters in the app's `gradle/libs.versions.toml`; update the table when a network is added or removed.
+- DT Exchange has no end-user SDK privacy policy we could find; the link points to Digital Turbine's general privacy policy. Check it before launch.
+- Children's card-report notes: decision pending; the pages do not yet say anything specific about them.
