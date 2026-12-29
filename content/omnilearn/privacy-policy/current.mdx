@@ -49,12 +49,12 @@ To stop abuse (for example, one device creating thousands of accounts) and so th
 
 **Device and app check.** When a guest account is created we ask **Google Play Integrity** to confirm that the request comes from a genuine copy of OmniLearn on a genuine Android device. Google returns a verdict to us; we use it only to decide whether to create the account and to fight fraud.
 
-**Signing in (optional, 13 and over).** Learners aged 13 or over can turn their guest account into a full account, so their progress is safe if they change phones. Learners under 13 cannot sign in at all (Section 7).
+**Signing in (optional, 13 and over).** Learners aged 13 or over can turn their guest account into a full Laxmi Solutions account, so their progress is safe if they change phones. A Laxmi Solutions account is **only available to people aged 13 and over**, so learners under 13 use OmniLearn with a guest account only and cannot sign in at all (Section 7).
 
 - **Email and password** — we store your email address and a one-way hash of your password (never the password itself). You may also choose a username, which is how other learners see you if you use the social features (Section 3.7).
 - **Sign in with Google** — Google shares your Google-verified email address, name and profile picture. We do not ask Google for anything else. Your Google name and picture are never shown to other learners.
 
-Your Laxmi Solutions account is shared with our other learning product, **Code Sprout**: the same account and progress work in both, and deleting it deletes it in both.
+Your Laxmi Solutions account is shared with our other learning product, **Code Sprout**: the same account and progress work in both, and deleting it deletes it in both. Code Sprout's own terms also require account holders to be at least 13, and learners under 18 to have a parent's or guardian's permission. An OmniLearn guest account is not a Laxmi Solutions account and cannot be used to sign in to Code Sprout.
 
 ### 3.2 Your learning
 
@@ -64,6 +64,7 @@ To teach you and save your progress we keep:
 - **Answers to cards** — whether each answer was right or wrong. We store the content of an answer **only when it was wrong**, and then only a truncated sample (at most about 8 KB), so we can find confusing cards and fix them.
 - **Code you submit for checking** — sent to the judge to be run against the card's tests. The judge may cache a result for **up to 6 hours** so the same code is not run twice.
 - **XP, streak and review schedule** — your points, how many days in a row you have learned, streak freezes, and when each card should come back for review.
+- **Bookmarks** — the cards and lessons you bookmark, and an optional note of up to 500 characters on each, so you can come back to them. For learners aged 13 and over, bookmarks and their notes are saved to your account so they appear on your other devices. For learners under 13 (and until the age screen is answered), we receive only which cards and lessons are bookmarked; **the notes stay on the phone and are never sent to us** (Section 7).
 - **Your time zone** — so your streak and daily goals roll over at **your** local midnight, not ours.
 - **Attempt history** — a log of each lesson session (when it started, how long it took, the outcome of each card). This is kept for **6 months** and then deleted (Section 8).
 
@@ -104,9 +105,12 @@ OmniLearn has optional social features that are offered **only to learners whose
 | Age band | Weekly leagues | Others can find me | Share my progress |
 |---|---|---|---|
 | **13 to 17** | **Off** | **Off** | **Off** |
-| **18 and over** | On | On | On |
+| **18 and over** | On | **Off until you choose** | **Off until you choose** |
 
-For learners aged 13 to 17, the app turns all three choices off the first time an account is used on their phone; the learner can turn each one on later. Adults can turn each one off at any time. You can change them on the League and Friends screens.
+- **Learners aged 13 to 17** start **private**: the app turns all three choices off the first time an account is used on their phone, and the learner can turn each one on later.
+- **Learners aged 18 and over** are placed in weekly leagues unless they turn leagues off. "Others can find me" and "Share my progress" stay **off** until the learner chooses: the first time they open **Social**, the app asks whether they want to be findable by username and whether to share their progress with friends. Nothing is shared with friends, and nobody can find them by username, until they say yes.
+
+You can change any of these choices at any time on the League and Friends screens.
 
 **Announcements.** We sometimes show a "What's new" note in the app. Notes are the same for everyone, and which ones you have read is remembered only on your phone. A link from a note to a web page is shown only to learners aged 13 and over.
 
@@ -121,7 +125,7 @@ Signed-in learners aged 13 or over with a verified email address can turn on **E
 
 ### 3.9 Card reports
 
-You can report a problem with any card in the app (**Report a problem**). You choose a reason — the answer is wrong, it's unclear, there's a typo, something's broken, it's offensive, or something else — and can add an **optional note** of up to 500 characters. We receive the report with your account ID, the course, lesson and card, the reason and your note. Reports are read by our course team only and are never shown to other learners. Please do not put personal information in the note. You can send up to 30 reports an hour.
+You can report a problem with any card in the app (**Report a problem**). You choose a reason — the answer is wrong, it's unclear, there's a typo, something's broken, it's offensive, or something else — and, if you are 13 or over, can add an **optional note** of up to 500 characters. Learners under 13 (and learners who have not answered the age screen) choose a reason only: the app does not offer them a note. We receive the report with your account ID, the course, lesson and card, the reason and your note, if any. Reports are read by our course team only and are never shown to other learners. Please do not put personal information in the note. You can send up to 30 reports an hour.
 
 ### 3.10 What we do not collect
 
@@ -136,7 +140,7 @@ You can report a problem with any card in the app (**Report a problem**). You ch
 | Purpose | Information used | Legal basis (where GDPR applies) |
 |---|---|---|
 | Create, secure and sign in to your account | Account ID, device-ID hash, Play Integrity verdict, email, password hash, Google profile | Performing our contract with you; legitimate interest in preventing fraud |
-| Teach you and save your progress | Lesson progress, answers, XP, streak, time zone, review schedule | Performing our contract |
+| Teach you and save your progress | Lesson progress, answers, XP, streak, time zone, review schedule, bookmarks (and their notes, 13 and over only) | Performing our contract |
 | Check code you write | Code submissions and their results | Performing our contract |
 | Improve courses and fix wrong or confusing cards | Sampled wrong answers, attempt history, usage events | Legitimate interest in improving the Service |
 | Social features you choose to use (leagues, friends, progress sharing, blocking) | Username, avatar, weekly XP, streak, current course, friends, blocks, social settings | Performing our contract with you |
@@ -159,7 +163,7 @@ We share information only with service providers who help us run OmniLearn, and 
 
 | Recipient | What they receive | Purpose |
 |---|---|---|
-| **Laxmi Solutions — content service** | Your account ID, progress, answers, attempt history, time zone, usage events, card reports, social settings, friends and blocks, league entries, referral data (device identifier as a keyed hash only) | Delivering courses, saving progress and running the social features |
+| **Laxmi Solutions — content service** | Your account ID, progress, answers, attempt history, time zone, bookmarks (notes only from learners aged 13 and over), usage events, card reports, social settings, friends and blocks, league entries, referral data (device identifier as a keyed hash only) | Delivering courses, saving progress and running the social features |
 | **Laxmi Solutions — identity service** (`ls-judge-auth.laxmi.solutions`) | Account ID, device-ID hash, email, password hash, Google profile, username, session data, email-reminder choices | Accounts, sign-in and email reminders |
 | **Laxmi Solutions — judge** (`runtimes.laxmi.solutions`) | Code you submit and the card's tests | Running code in an isolated sandbox |
 | **Amazon Web Services** | Hosts the services above | Servers and storage in **India (Mumbai, ap-south-1)** |
@@ -218,12 +222,13 @@ OmniLearn is designed for a **mixed audience aged 8 and over**, including childr
 For learners who indicate they are **under 13**:
 
 - They can use the full course with a **guest account that holds no personal details**, and **only** with a guest account: the app offers **no sign-in of any kind** (no email and password, no Google sign-in), so we never ask a child for an email address. The same applies until the age screen has been answered.
+- They **cannot send us notes**: when they report a problem with a card they choose a reason only, with no note (Section 3.9), and any note they add to a bookmark stays on the phone (Section 3.2).
 - They **cannot use the social features** (leagues, friends, progress sharing, referrals), and the app keeps their account out of leagues and search on our servers (Section 3.7). They are not offered email reminders, and links from in-app announcements to web pages are not shown to them.
 - Ads are **non-personalised**, child-directed, **G-rated** and **banner-only**, and every ad network is told the learner is a child (Section 6). The advertising ID is not used for ads.
 - We collect only what the app needs to work: progress and learning data, the device-ID hash used for fraud prevention and to keep progress across reinstalls, and the technical data in Section 3.4. These are used to run the Service, not to build profiles or for marketing.
 - There is **no chat, messaging or other free text between learners** anywhere in the app.
 
-For learners aged **13 to 17**, the social features are available but start **private**: out of leagues, not findable by username, and progress not shared, until the learner turns each choice on (Section 3.7). Their ads are always non-personalised.
+For learners aged **13 to 17**, the social features are available but start **private**: out of leagues, not findable by username, and progress not shared, until the learner turns each choice on (Section 3.7). Their ads are always non-personalised. They may sign in to a Laxmi Solutions account; if they are under the age of majority where they live, they need a parent's or guardian's permission, as our [Terms of Service](https://legal.laxmi.solutions/omnilearn/terms-of-service) explain.
 
 The age band from the age screen stays on the phone (Section 3.3).
 
@@ -246,6 +251,7 @@ We keep personal information only as long as we need it for the purpose it was c
 | **Code-check results** cached by the judge | Up to **6 hours** |
 | **Social settings, friends and blocks** | Until you change them or delete your account |
 | **League weeks** (your tier, weekly XP and rank) | **26 weeks**, then deleted automatically; deleted with your account |
+| **Bookmarks** and their notes (notes of learners 13 and over only) | Until you remove them or delete your account |
 | **Referral code and status** | For the life of the account; deleted with it |
 | **Keyed hashes of devices a referral code was redeemed on** | Kept without any link to an account, so a device cannot redeem a code twice |
 | **Card reports** and their notes | Until our course team closes them, then **12 months**; deleted with your account |
@@ -257,7 +263,7 @@ We keep personal information only as long as we need it for the purpose it was c
 | **Crash reports** (only if crash diagnostics are added; none are collected today) | `{{CRASH_REPORT_RETENTION}}` |
 | **Records of account changes and deletions** | **12 months**, so we can handle disputes and investigations |
 | **Purchase records** from Google Play | Up to **2 years**, or longer where tax or accounting law requires |
-| **Data on your phone** (course cache, progress waiting to upload, your age band, settings, Parent view PIN, announcements you have read) | Until you delete your account, sign out, clear the app's data or uninstall the app |
+| **Data on your phone** (course cache, progress waiting to upload, your age band, settings, Parent view PIN, announcements you have read, and bookmark notes of learners under 13) | Until you delete your account, sign out, clear the app's data or uninstall the app |
 
 Information may remain in encrypted backups for a short time after deletion until those backups are overwritten.
 
