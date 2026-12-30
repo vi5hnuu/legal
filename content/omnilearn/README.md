@@ -14,8 +14,7 @@ These texts are drafts written from the app's design docs and have **not been re
 
 ## Facts to confirm or fill in
 
-- `{{USAGE_EVENT_RETENTION}}` and `{{CRASH_REPORT_RETENTION}}` in privacy §8: not decided yet.
-- `{{GRIEVANCE_OFFICER_NAME}}` and `{{POSTAL_ADDRESS}}` in privacy §14: to be filled in by the owner.
+- `{{POSTAL_ADDRESS}}` in privacy §14: to be filled in by the owner.
 - Idle guest deletion is stated as "after a period of inactivity"; the auth service defaults to 7 days (`AUTH_GUEST_EXPIRY_DAYS`, extended on each token refresh), but it is configurable. State the number if it is final.
 - Server region (India, AWS ap-south-1), 30-day log rotation, 30-day deletion window and 12-month audit records are taken from Code Sprout's policy, which runs on the same services.
 - Features described as rolling out: subscriptions and first-party usage events. Crash diagnostics are described conditionally (no crash SDK ships yet). Update the pages as each ships, and update the Play Data safety form to match.
