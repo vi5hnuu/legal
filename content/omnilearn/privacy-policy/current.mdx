@@ -91,9 +91,9 @@ To teach you and save your progress we keep:
 
 **Certificates.** When you pass an exam we issue a certificate with a code, the course title, the issue date and your score.
 
-- **Your name appears only if you choose to add one.** Signed-in learners aged 13 and over can add a name when they submit the exam or later on the Certificates screen (one change after that). There is no name by default, and we never take one from your profile.
-- **Children and guests:** for learners under 13, learners whose age is not known, and guest accounts, any name you type is kept **only on the phone** and printed only on the PDF the phone makes. It is never sent to us. Accounts that are marked as belonging to someone under 18 on Code Sprout (Section 3.4) cannot add a name either.
-- **Public verification.** For learners aged 13 and over the certificate carries a link and QR code to a **public verification page** on our website. Anyone who has the code can see the name (only if one was added), the course title, the issue date and the code. The page does not show your score, username or account ID. It asks search engines not to index it, but a link preview of it (for example when you share the link in a message) can show the name. Certificates of learners under 13 have no verification page.
+- **Your name appears only if you choose to add one, and only if you are 18 or over.** Signed-in learners aged 18 and over can add a name when they submit the exam or later on the Certificates screen (one change after that). There is no name by default, and we never take one from your profile.
+- **Learners under 18 and guests:** a certificate of a learner under 18 **never carries a name on our servers**. For learners aged 13 to 17, learners under 13, learners whose age is not known, and guest accounts, any name you type is kept **only on the phone** and printed only on the PDF the phone makes. It is never sent to us. Our servers also refuse a name for any account whose age band is **under 18** (Section 3.4), whatever the app sends.
+- **Public verification.** For learners aged 13 and over the certificate carries a link and QR code to a **public verification page** on our website. Anyone who has the code can see the name (only if one was added, which only learners aged 18 and over can do), the course title, the issue date and the code. The page does not show your score, username or account ID. It asks search engines not to index it, but a link preview of it (for example when you share the link in a message) can show the name. Certificates of learners under 13 have no verification page.
 - A certificate confirms that the account completed an unsupervised online exam. It does **not** verify who took it.
 - We may **revoke** a certificate, for example if it was earned by cheating; a revoked certificate's page then shows only the code.
 - Certificates are kept for the life of your account and deleted with it, after which the code no longer works.
@@ -102,11 +102,22 @@ To teach you and save your progress we keep:
 
 When you first open the app we show a **neutral age screen** asking for your birth month and year, with nothing pre-selected. The app turns the answer into an age band — **under 13**, **13 to 17**, or **18 and over** — and stores on the phone only your age in whole years (counted no higher than 18) and the date you answered, **never your birth month**. The band decides how ads behave (Section 6), whether sign-in, the social features (Section 3.9), code-draft and note syncing, certificate names and email reminders (Section 3.10) are offered, and which social settings an account starts with. Until the age screen is answered, the app treats the learner as under 13 and shows no ads.
 
-**The age band is stored on your phone and is not sent to our servers.** If your phone backs up app data to your Google account, that backup can include it. Our servers can see the private social settings the app applies for learners under 18 (Section 3.9), but not your age.
+**What is stored on your phone.** Your age and the date you answered stay on the phone. If your phone backs up app data to your Google account, that backup can include them.
+
+**What the app tells our servers: whether you are under 18.** When a learner aged 13 or over signs in to a Laxmi Solutions account (and once for an account already signed in when the app is updated), the app tells our content service whether the learner is **under 18** or **18 and over**. We call this the account's **age band**. The app sends nothing else about your age: never your age in years, your birth month or your date of birth. It sends the age band again only if it changes on the phone, for example after an 18th birthday. Nothing is sent for guest accounts or for learners under 13, who cannot sign in.
+
+We use the age band so that our servers, not only the app, protect learners under 18:
+
+- a certificate of an account whose age band is **under 18** never carries a name (Section 3.3); and
+- the account has no public profile on Code Sprout, which shares the account. Code Sprout also uses the same age band to show such an account non-personalised ads only (see the Code Sprout Privacy Policy).
+
+Once an account's age band is **under 18**, it stays that way. It does not change to **18 and over** on its own, and the OmniLearn app cannot change it, even after the phone counts you as 18. It changes only through a step that checks your date of birth, as the Code Sprout Privacy Policy describes; that step checks the date and does not keep it. Until then, a learner who has turned 18 still cannot add a name to a certificate.
+
+Our servers can also see the private social settings the app applies for learners under 18 (Section 3.9).
 
 **Date of birth.** When you create a guest or signed-in account, our identity service may ask for your date of birth so it can check that you meet an age requirement. If it does, the app asks for it and sends it to the identity service only, which **checks it and discards it**. The identity service keeps only the result — the highest age requirement you met (for example "at least 13") and when — never the date itself. The app keeps the date only in memory for that request. A learner under 13 is never asked, and the app never sends a child's date of birth.
 
-On Code Sprout, the same account can also carry an age band of **under 18** or **18 and over** set by Code Sprout (see the Code Sprout Privacy Policy). OmniLearn reads that band only to decide whether a name may be added to a certificate.
+The age band belongs to the account, so it can also be set on Code Sprout (see the Code Sprout Privacy Policy). Whichever app set it, it applies to both. OmniLearn reads it only to decide whether a name may be added to a certificate.
 
 ### 3.5 Device and app checks (Google Play Integrity)
 
@@ -195,7 +206,8 @@ You can report a problem with any card in the app (**Report a problem**). You ch
 | Create, secure and sign in to your account | Account ID, keyed device hash, age-check result, notice acceptance, Play Integrity verdict, email, password hash, Google profile, session records | Performing our contract with you; legitimate interest in preventing fraud; legal obligation (age requirements) |
 | Teach you and save your progress | Lesson progress, answers, XP, streak, time zone, review schedule, settings, lesson ratings, bookmarks and code drafts (notes and drafts 13 and over only) | Performing our contract |
 | Check code you write | Code submissions and their results | Performing our contract |
-| Run exams and issue certificates | Exam attempts, scores, certificates and the name you choose to add | Performing our contract |
+| Run exams and issue certificates | Exam attempts, scores, certificates and the name you choose to add (18 and over only) | Performing our contract |
+| Keep learners under 18 from having a name on a certificate or a public profile | The account's age band (under 18 or 18 and over) | Legal obligation and legitimate interest in protecting young learners |
 | Improve courses and fix wrong or confusing cards | Stored answer samples, attempt history, lesson ratings | Legitimate interest in improving the Service |
 | Keep leagues and rewards fair | Anti-cheat and integrity flags, Play Integrity verdicts | Legitimate interest in preventing cheating and fraud |
 | Social features you choose to use (leagues, friends, progress sharing, blocking, reporting learners) | Username, avatar, weekly XP, streak, current course, friends, blocks, social settings, learner reports | Performing our contract with you; legitimate interest in keeping learners safe |
@@ -217,7 +229,7 @@ We share information only with service providers who help us run OmniLearn, and 
 
 | Recipient | What they receive | Purpose |
 |---|---|---|
-| **Laxmi Solutions — content service** | Your account ID, progress, answers, attempt history, time zone, settings, lesson ratings, bookmarks and code drafts (notes and drafts only from learners aged 13 and over), code you run, exam attempts, certificates, card and learner reports, social settings, friends and blocks, league entries, referral data (device identifier and IP address as keyed hashes only), Play Integrity verdicts, rewarded-ad records | Delivering courses, saving progress, exams, and running the social features |
+| **Laxmi Solutions — content service** | Your account ID, progress, answers, attempt history, time zone, settings, lesson ratings, bookmarks and code drafts (notes and drafts only from learners aged 13 and over), code you run, exam attempts, certificates, the account's age band (under 18 or 18 and over; signed-in learners aged 13 and over only), card and learner reports, social settings, friends and blocks, league entries, referral data (device identifier and IP address as keyed hashes only), Play Integrity verdicts, rewarded-ad records | Delivering courses, saving progress, exams, and running the social features |
 | **Laxmi Solutions — identity service** (`ls-judge-auth.laxmi.solutions`) | Account ID, keyed device hash, date of birth (checked and discarded), age-check result, notice acceptance, email, password hash, Google profile, username, session records, email-reminder choices | Accounts, sign-in and email reminders |
 | **Laxmi Solutions — judge** (`runtimes.laxmi.solutions`) | Code you run or submit and the card's tests | Running code in an isolated sandbox |
 | **Amazon Web Services** | Hosts the services above | Servers and storage in **India (Mumbai, ap-south-1)** |
@@ -230,7 +242,7 @@ We share information only with service providers who help us run OmniLearn, and 
 | **Have I Been Pwned** (Pwned Passwords) | Only where the breached-password check is on: the first 5 characters of a one-way hash of a new password | Warning you about breached passwords |
 | **Google — Play "Continue learning"** | Only if we turn this feature on, and only for learners aged 13 and over: the title of the course and lesson you are taking | Showing your next lesson on Google Play surfaces |
 | **Other learners** (13 and over only) | Your username, avatar and weekly XP in your league; your XP this week, streak and course to friends, if you share progress (Section 3.9) | Social features |
-| **Anyone with a certificate's code** (13 and over only) | The name you chose to add (if any), the course title, the issue date and the code (Section 3.3) | Certificate verification |
+| **Anyone with a certificate's code** (13 and over only) | The name you chose to add (if any; 18 and over only), the course title, the issue date and the code (Section 3.3) | Certificate verification |
 
 We may also disclose information if the law requires it, to protect the safety of our users or the public, or as part of a merger or sale of the business (in which case this Policy continues to apply to your data).
 
@@ -293,7 +305,7 @@ For learners who indicate they are **under 13**:
 
 For learners aged **13 to 17**, the social features are available but start **private**: out of leagues, not findable by username, and progress not shared, until the learner turns each choice on (Section 3.9). Their ads are always non-personalised. They may sign in to a Laxmi Solutions account; if they are under the age of majority where they live, they need a parent's or guardian's permission, as our [Terms of Service](https://legal.laxmi.solutions/omnilearn/terms-of-service) explain. **The OmniLearn app does not currently ask for or record a parent's or guardian's consent.** India's Digital Personal Data Protection Rules, 2025, whose duties on children's data apply from 13 May 2027, treat everyone under 18 as a child and require verifiable consent from a parent; OmniLearn does not yet have a way to obtain that consent (Section 9.2).
 
-The age band from the age screen stays on the phone (Section 3.4).
+Their certificates **never carry a name** on our servers: a name they type is kept only on the phone, for the PDF it makes (Section 3.3). When they sign in, the app tells our servers that the account is **under 18**, and nothing else about their age (Section 3.4).
 
 **Parent view.** On a child's phone, **Profile** offers a **Parent view** protected by a PIN that the parent chooses. It shows the child's progress, current course and time spent learning this week, and the reminder and sound settings. Everything in the Parent view, including the PIN (kept only as a salted hash in the phone's encrypted storage), stays on the phone and is not sent to us.
 
@@ -322,6 +334,7 @@ We keep personal information only as long as we need it for the purpose it was c
 | **Exam results** (passing attempts) | For the life of the account; deleted with it |
 | **Other exam attempts** (failed, expired or voided) | **6 months** after the attempt ends |
 | **Certificates** (and the name you added) | For the life of the account; deleted with it |
+| **Account age band** (under 18 or 18 and over) | For the life of the account; deleted with it |
 | **Streak repairs** | **1 year** |
 | **Rewarded-ad records** | **30 days** after the reward expires (a reward can be used for 7 days) |
 | **Social settings, friends and blocks** | Until you change them or delete your account |
@@ -344,7 +357,7 @@ We keep personal information only as long as we need it for the purpose it was c
 | **Audit records of actions our team takes on your account** (for example restoring a streak, removing a username, revoking a certificate, deciding a report about you, granting a badge or Pro, or viewing your data to help you) | **2 years** (removed in monthly batches, so up to a month longer), with your account ID, and — for a removed username — the old username and the staff member's note. These records are **not deleted when you delete your account**: they show who on our team did what, and to whom |
 | **Purchase records** from Google Play | **2 years after the subscription ends**, or longer where tax or accounting law requires. When you delete your account they are detached from it and kept for that period |
 | **Backups** | Database backups are kept for about **14 days**, so deleted data can remain in them until they are overwritten |
-| **Data on your phone** (course cache, progress waiting to upload, your age, settings, Parent view PIN, announcements you have read, exam receipts, and for learners under 13 their bookmark notes, code drafts and certificate names) | Until you delete your account, sign out, clear the app's data or uninstall the app. A backup of the phone to your Google account can include the age and settings, but not sign-in tokens, code drafts or certificate names |
+| **Data on your phone** (course cache, progress waiting to upload, your age, settings, Parent view PIN, announcements you have read, exam receipts, for learners under 13 their bookmark notes and code drafts, and for learners under 18 and guests their certificate names) | Until you delete your account, sign out, clear the app's data or uninstall the app. A backup of the phone to your Google account can include the age and settings, but not sign-in tokens, code drafts or certificate names |
 
 ---
 

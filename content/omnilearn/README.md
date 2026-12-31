@@ -32,6 +32,11 @@ Check each of these before the effective date. If one isn't true when the pages 
 
 - **Guest expiry of 7 days** is the auth default (`app.guest.expiry-days`, `AUTH_GUEST_EXPIRY_DAYS`, extended on each token refresh). The production env file isn't in any repo. If production sets another value, change OmniLearn privacy §3.1, §7, §8, terms §3, support, and Code Sprout privacy §2.1, §8 and terms §2.
 - **Code Sprout's guardian checkbox is not recorded.** Neither the website (web #142) nor the Android app sends `guardianConsent` or `noticeVersion` to auth, so auth's consent ledger (auth #18) writes nothing for Code Sprout. Code Sprout privacy §5 says so. Turning auth's guardian age on for `code-sprout-cms` today would also break sign-up (the web treats every 428 as "date of birth required"). Once the clients send the field, remove the "no consent record is kept for Code Sprout accounts yet" sentence.
+- **No certificate names for OmniLearn learners under 18.** OmniLearn privacy §3.3, §3.4, §4, §5, §7, §8 and terms §5a describe this. It depends on:
+  - the CMS letting an OmniLearn token set the age band (`PUT /v1/me/preferences`, CMS PR #62); and
+  - the app declaring MINOR for a signed-in teen and ADULT for an adult, and offering the name step to adults only (`AgeBandDeclaration`, `CertificateNaming.allowedFor`, branch `feature/ui-refresh`).
+
+  Ship both before the effective date. Until the CMS is deployed, the app keeps retrying the declaration. Meanwhile the app sends no teen's name to the server, and keeps it on the phone instead.
 - **OmniLearn has no guardian step at all.** The app does not ask for or record a parent's consent; OmniLearn privacy §7 and terms §2 say so.
 - **Consent withdrawal deletes the account by hand.** Auth sends `user.consent_withdrawn`, but the CMS ignores it. Until it handles it, delete the account yourself when a parent withdraws.
 - **Code Sprout Android app:** the policy describes `feat/age-step` (date of birth, 13+, MINOR/unknown → teen treatment and non-personalised ads). `feat/kmp-app` without it gives everyone personalised ads by UMP choice. Ship `feat/age-step` before the effective date. The app also has **no link to the privacy policy or terms** and no terms checkbox; Code Sprout privacy §4 therefore says consent in the app is given by creating an account. Play expects a privacy-policy link in the app.
@@ -43,8 +48,7 @@ Check each of these before the effective date. If one isn't true when the pages 
 
 ## Points where the code differs from what was intended (decide, then fix the code or the page)
 
-- **Certificate names for OmniLearn teens.** A signed-in OmniLearn learner aged 13 to 17 can put a name on a publicly verifiable certificate. The CMS blocks names only for accounts whose Code Sprout age band is MINOR, and the OmniLearn app never sets that band. The policy describes this as it is. If names should never appear for under-18s, block it in the app (`CertificateNaming.allowedFor`) and change OmniLearn privacy §3.3 and terms §5a.
-- **A certificate named before an account became MINOR keeps its name.** Nothing clears it.
+- **A certificate named before an account became MINOR keeps its name.** Nothing clears it. OmniLearn privacy §3.3 and §3.4 say a certificate of an under-18 account never carries a name. That holds unless an adult account that already named a certificate later becomes MINOR. Before launch no such certificate exists. If it matters, hide the name on verification for MINOR accounts, or clear it when the band becomes MINOR.
 - **Signed-in 13–17 learners are in leagues by default on the server.** The app turns leagues off before their first upload, so the policy's "start private" is true for the app, but the server doesn't enforce it.
 - **The CMS accepts drafts and bookmark notes from guests** (CMS-21 is not fixed server-side). The OmniLearn app never sends them for children or unknown age, which is what the policy describes.
 - **The age band is not in the Code Sprout data export.** It is shown in `GET /v1/me`.
