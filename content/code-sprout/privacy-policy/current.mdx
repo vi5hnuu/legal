@@ -1,30 +1,30 @@
 ---
 title: Privacy Policy
-effectiveDate: 2027-01-05
-lastUpdated: 2026-12-29
+effectiveDate: 2027-01-08
+lastUpdated: 2026-12-31
 brand: Code Sprout
 brandSlug: code-sprout
-description: Privacy Policy for Code Sprout — what we collect, how long we keep it, how you can access, export, or delete it, and your rights under India's DPDPA, 2023.
+description: Privacy Policy for Code Sprout (website and Android app) — what we collect, the age step and parental permission, ads, how long we keep data, how you can access, export, or delete it, and your rights under India's DPDPA, 2023.
 versions:
   - date: "2026-10-23"
     label: Initial version
-  - date: "2027-01-05"
-    label: Minimum age lowered from 18 to 13; users under 18 need a parent's or guardian's permission
+  - date: "2027-01-08"
+    label: Minimum age 13 with a date-of-birth check, and a parent's or guardian's permission under 18; covers the Android app and its AdMob ads; non-personalised ads and hidden public profiles for under-18s; names the operator; corrects ad opt-outs, retention, logs and audit records
 ---
 
 # Privacy Policy for Code Sprout
 
-_Last updated: December 29, 2026 · Effective: December 29, 2026_
+_Last updated: December 31, 2026 · Effective: January 8, 2027_
 
-This Privacy Policy describes how **Code Sprout** ("We", "Us", "Our"), operated by **Laxmi Solutions**, collects, uses, retains, and protects your personal data when you use the Code Sprout website at [https://code-sprout.laxmi.solutions](https://code-sprout.laxmi.solutions) and the APIs that back it (together, the "Service"). By using the Service you agree to the practices described here.
+This Privacy Policy describes how **Code Sprout** ("We", "Us", "Our"), operated by `{{OWNER_NAME}}`, trading as **Laxmi Solutions**, collects, uses, retains, and protects your personal data when you use the Code Sprout website at [https://code-sprout.laxmi.solutions](https://code-sprout.laxmi.solutions), the Code Sprout Android app, and the APIs that back them (together, the "Service"). By using the Service you agree to the practices described here.
 
-This Policy is written to meet the requirements of India's **Digital Personal Data Protection Act, 2023 ("DPDPA")**. In this Policy, "You" refers to the **Data Principal** and we refer to ourselves as the **Data Fiduciary**.
+This Policy is written with India's **Digital Personal Data Protection Act, 2023 ("DPDPA")** in mind. In this Policy, "You" refers to the **Data Principal**, and `{{OWNER_NAME}}`, trading as Laxmi Solutions, is the **Data Fiduciary**. Most duties under the DPDPA and the Digital Personal Data Protection Rules, 2025 apply from **13 May 2027**. We are still working towards some of them and do not yet meet them all — in particular the **verifiable consent of a parent or guardian** for users under 18 (Section 5) and the minimum period for keeping server logs (Section 8).
 
 ---
 
 ## 1. What is Code Sprout?
 
-Code Sprout is a coding-practice website: tutorials and articles, a library of practice problems with an in-browser editor and automatic judge, study plans, a comment and bookmark layer, and a Studio for authoring new content. You can read anonymously; you need an account to run and submit code, bookmark problems, comment, or publish content.
+Code Sprout is a coding-practice service: tutorials and articles, a library of practice problems with an editor and automatic judge, study plans, a comment and bookmark layer, and a Studio for authoring new content. It is available as a website and as an Android app. You can read anonymously; you need an account to run and submit code, bookmark problems, comment, or publish content. The Service is free and funded by ads: Google AdSense on the website (Section 6a) and Google AdMob in the Android app (Section 6b).
 
 ---
 
@@ -45,7 +45,25 @@ You may instead sign in with **Google**, in which case we receive, through Googl
 
 We do not request any additional Google scopes beyond standard OpenID Connect profile data.
 
-### 2.2 Information you give us by using Code Sprout
+You can also **continue as a guest**: a guest account has no email address or name, and can later be turned into a full account. A guest account that is not used for **7 days** is deleted automatically.
+
+For each device you are signed in on, the identity service keeps a **session record**: a hash of the sign-in token, a device label, your browser's or the app's user agent, and a shortened IP address (the first three parts of an IPv4 address, or the first 48 bits of an IPv6 address). A session lasts until you sign out or 30 days after it was last used.
+
+Your account is a Laxmi Solutions account, shared with our other learning product, OmniLearn. Deleting it deletes it in both.
+
+### 2.2 Your date of birth and age band
+
+When you create an account (including a guest account, and when you first sign in with Google or turn a guest account into a full account), we ask for your **date of birth**.
+
+- The date is sent to our identity service, which **checks it and discards it**. It keeps only the result — the highest age requirement you met (for example "at least 13") and when — never the date itself. The website and the app hold the date only in memory for that request and do not store it.
+- If you are **under 13**, you cannot create an account (Section 5).
+- If you are **13 to 17**, we show your age and ask you to confirm it, then ask you to tick a box confirming that **a parent or guardian has given you permission** to use Code Sprout. You cannot continue without ticking it (Section 5).
+- Your account then carries an **age band**: **MINOR** (under 18) or **ADULT** (18 and over), stored by our content service with the time it was declared. We use it to switch off personalised ads (Sections 6a and 6b), to hide the public profile of users under 18 (Section 11), and to stop a name being printed on an OmniLearn certificate of a user under 18.
+- **MINOR stays until you show you are 18.** To change MINOR to ADULT, you enter your date of birth again (**Settings → Privacy → Update my age** in the app). Our content service checks it against the earlier declaration and **discards it**; it is never stored, logged or shown back. You can try 5 times a day. The band is deleted when your account is deleted.
+
+On the device where you answered, we also remember your answer: the website keeps in your browser's local storage whether someone confirmed an age of 13 to 17 here (so ads on this browser stay non-personalised, even after you sign out) and, for up to 7 days while sign-up is pending, the age band with the email address and username you are signing up with. The Android app keeps the same kind of information in its own storage on the phone.
+
+### 2.3 Information you give us by using Code Sprout
 
 - Content you author in the Studio: articles, problem statements, test sets, solutions, videos, study plans.
 - Code you run or submit against practice problems. Your submissions and their verdicts are stored in your account's submission history.
@@ -54,20 +72,31 @@ We do not request any additional Google scopes beyond standard OpenID Connect pr
 - Bookmarks and the lists you organise them in (private by default).
 - Likes, follows, and ratings you give.
 - Your display name, handle, bio and avatar as you edit them on your profile.
+- Your reading progress through articles and study plans.
 - Reports you submit about content or users.
 
-### 2.3 Information we observe
+### 2.4 Information we observe
+
+When you view or share a page, the website and the app tell our server so we can show view and share counts. To count each reader once, the server keeps a short-lived key made from your account ID, the anonymous browser id (Section 10) or your IP address, for 30 minutes (views) or 1 hour (shares); only the totals are kept after that.
 
 Our servers log a limited amount of technical data per request:
 
-- HTTP method, path, response status, latency, and a request id (also returned as `X-Request-ID`)
-- Your IP address (used for rate limiting and the anonymous-tier per-IP quota)
-- A random anonymous browser id from the `cs_cid` cookie (Section 10), used the same way so readers who share one network address are not limited or counted as one person
-- Structured application logs, kept on rolling daily files and rotated out after approximately 30 days
+- HTTP method, path, response status, response size, latency, and a request id (also returned as `X-Request-ID`). The content service's request log does not record your IP address.
+- Your IP address and the anonymous browser id from the `cs_cid` cookie (Section 10) are used in memory for rate limiting and the anonymous-tier quota, so readers who share one network address are not limited or counted as one person.
+- Our identity service logs failed sign-ins with a masked identifier, and refused human checks with your IP address and the reason.
 
-We do **not** log request bodies, your password, your session token, or the contents of your code submissions in these access logs.
+These logs are rotated out automatically as new logs are written. We do not yet apply a fixed time limit to them, and we do not archive them. We do **not** log request bodies, your password, your session token, or the contents of your code submissions in these logs.
 
-When you sign in, create an account, continue as a guest, ask for a password-reset or verification e-mail, or change your password, a **human check** by Cloudflare Turnstile runs on that form (see Section 6). It is usually invisible. Cloudflare evaluates signals from your browser and device, such as your IP address, browser characteristics and how the page is interacted with, and gives us only a pass or fail result. We do not receive or store those signals. Our identity service logs failed checks with your IP address and the reason, to detect abuse.
+When you sign in, create an account, continue as a guest, ask for a password-reset or verification e-mail, or change your password on the website, a **human check** by Cloudflare Turnstile runs on that form (see Section 6). It is usually invisible. Cloudflare evaluates signals from your browser and device, such as your IP address, browser characteristics and how the page is interacted with, and gives us only a pass or fail result. We do not receive or store those signals.
+
+### 2.5 The Android app
+
+The Code Sprout Android app uses the same account, content service and identity service as the website, and sends the same kinds of information described above. In addition:
+
+- **On your phone** the app keeps your sign-in tokens (encrypted with a key held by the Android Keystore and excluded from device backups), your settings (theme, code language, daily reminder), your code drafts, the age information in Section 2.2, counters used to limit how often full-screen ads appear, and caches of pages and images. If your phone backs up app data to your Google account, that backup can include everything except the sign-in tokens.
+- **Daily reminder:** if you turn it on, the app asks for permission to show notifications and shows the reminder from the phone. No reminder data is sent to us.
+- **Ads:** the app shows ads through Google AdMob (Section 6b). The app itself reads no device identifiers; the AdMob software can use the device's advertising ID where your age band and choices allow it.
+- The app does **not** include analytics, crash-reporting or other tracking software.
 
 ---
 
@@ -77,29 +106,32 @@ We collect the data above for these specific, limited purposes:
 
 | Purpose | What we use |
 |---|---|
-| Create and secure your account | email, password hash, Google profile (if OAuth), IP, session cookies, the pass/fail result of the human check on account forms |
+| Create and secure your account | email, password hash, Google profile (if OAuth), session records, IP, session cookies, the pass/fail result of the human check on account forms |
+| Check your age and apply the protections for users under 18 | date of birth (checked and discarded), age-check result, age band, the parent-or-guardian confirmation |
 | Judge the code you submit | submission source, selected language, problem id, verdict and timing |
-| Keep your learning history and progress | submissions, solved status, streaks, review schedule |
+| Keep your learning history and progress | submissions, solved status, streaks, review schedule, reading progress |
 | Let you contribute content | articles, problems, test sets, videos you author |
 | Deliver features you asked for | bookmarks, lists, follows, notes, comments, reports |
+| Show view and share counts | the short-lived key described in Section 2.4 |
 | Send transactional email | your email address — used for sign-up verification, password reset, and account-security notifications |
-| Rate-limit abuse and protect the service | IP address, rate-limit buckets in Redis |
-| Comply with law | records necessary for audit, dispute resolution, and lawful requests |
+| Show ads that fund the Service | see Sections 6a and 6b |
+| Rate-limit abuse and protect the service | IP address, the anonymous browser id, rate-limit buckets in Redis |
+| Comply with law and keep our team accountable | audit records, records necessary for dispute resolution and lawful requests |
 
-We do **not** sell your personal data. We do, however, show third-party advertisements via **Google AdSense** to help cover the cost of running the Service — see Section 6a below for exactly what AdSense receives and how to opt out of personalisation.
+We do **not** sell your personal data. We do, however, show third-party advertisements to help cover the cost of running the Service — see Sections 6a and 6b for exactly what is shared and how personalisation is controlled.
 
 ---
 
 ## 4. Consent (DPDPA Section 4–5)
 
-We rely on your **consent** as the lawful basis for most of this processing. You give consent by creating an account and ticking the checkbox at sign-up that confirms you have read and agree to this Privacy Policy and our Terms of Service.
+We rely on your **consent** as the lawful basis for most of this processing. On the website you give consent by creating an account and ticking the checkbox at sign-up that confirms you have read and agree to this Privacy Policy and our Terms of Service. In the Android app you give consent by creating an account.
 
 Your consent is:
 
 - **Specific** — covering the purposes listed in Section 3 above
-- **Informed** — through this Policy, which we present at the point of sign-up
-- **Free and unconditional** — you can decline, in which case you can still browse the site without an account (anonymous access is supported)
-- **Unambiguous** — through an affirmative check-box, not pre-ticked
+- **Informed** — through this Policy
+- **Free and unconditional** — you can decline, in which case you can still browse without an account (anonymous access is supported)
+- **Unambiguous** — through an affirmative act, never a pre-ticked box
 - **Withdrawable** — see Section 7 (Your Rights)
 
 Processing that is **necessary for a legitimate use** under Section 7 of the DPDPA (for example, security logging, fraud prevention, and complying with legal obligations) does not require your consent and is covered by the lawful bases in the Act.
@@ -108,11 +140,23 @@ Processing that is **necessary for a legitimate use** under Section 7 of the DPD
 
 ## 5. Children (DPDPA Section 9)
 
-You must be **at least 13 years old** to create an account. During sign-up we ask you to confirm your age. If we learn that an account belongs to someone **under 13**, we will suspend it and delete the account's personal data as soon as reasonably possible.
+You must be **at least 13 years old** to create an account. During sign-up we ask for your date of birth (Section 2.2). If you are under 13 you cannot create an account, and if we learn that an account belongs to someone **under 13**, we will suspend it and delete the account's personal data as soon as reasonably possible.
 
-**Users aged 13 to 17** may create an account only with the permission of a parent or legal guardian, who agrees to this Policy and our Terms of Service on their behalf. Under the DPDPA, everyone under 18 is a child, and processing a child's personal data needs the **verifiable consent of their parent or lawful guardian**. The same applies wherever local law sets an age of digital consent higher than 13 (for example, up to 16 in parts of the European Union): users below that age need their parent's or guardian's consent. Where such consent is required, we will ask for it, and take reasonable steps to check that it comes from the parent or guardian, in the way the applicable law requires; until it is given we may limit or suspend the account. A parent or guardian can exercise the rights in Section 7 on the child's behalf and can withdraw consent at any time by contacting our Grievance Officer (Section 13), in which case we will delete the child's account.
+**Users aged 13 to 17** may create an account only with the permission of a parent or legal guardian, who agrees to this Policy and our Terms of Service on their behalf. At sign-up, the user ticks a box confirming that a parent or guardian has given permission. This is a **self-declared confirmation**: we do not check who ticked it, and it is not verified parental consent.
 
-We do not knowingly track or behaviourally monitor users under 18, show them targeted advertising, or process their personal data for any secondary purpose. Advertising on the Service runs through Google AdSense in **non-personalised mode** for any reader we have reason to believe may be a child.
+**Consent records.** Our identity service can keep a record of this confirmation (a consent record). A consent record holds the type of consent (a guardian's consent), the method (a self-declared checkbox), the version of this Policy it was given for, the age group (under 18), how it was collected and when; it never holds a date of birth, IP address or device data. It is kept while the account exists and for **1 year** after the account is deleted, so we can show that consent was given. The website and the app do not yet send the confirmation to the identity service, so **no consent record is kept for Code Sprout accounts yet**: the box is required to continue, but no separate record of it is stored.
+
+Under the DPDPA, everyone under 18 is a child, and from 13 May 2027 the DPDP Rules require the **verifiable consent of a parent or lawful guardian** before a child's personal data is processed. The same applies wherever local law sets an age of digital consent higher than 13 (for example, up to 16 in parts of the European Union). A self-declared checkbox is not verifiable consent, and we do not yet have a way to verify it. Where such consent is required, we may ask for it, and for proof that it comes from the parent or guardian, and until it is given we may limit or suspend the account.
+
+A parent or guardian can exercise the rights in Section 7 on the child's behalf and can **withdraw consent** at any time by contacting our Grievance Officer (Section 13). We then delete the child's account.
+
+For accounts with the **MINOR** age band:
+
+- **Ads are non-personalised** on the website and in the app (Sections 6a and 6b).
+- **The public profile is hidden**: the profile page answers as if it did not exist, and the handle is left out of bylines on content and comments.
+- An OmniLearn certificate earned with the account cannot carry a name.
+
+We do not knowingly track or behaviourally monitor users under 18, show them targeted advertising, or process their personal data for any secondary purpose.
 
 If you believe a child under 13 has created an account, or that a user under 18 has done so without their parent's or guardian's permission, write to our Grievance Officer (Section 13) and we will act within statutory timelines.
 
@@ -130,9 +174,10 @@ To run the Service we route some data through the following service providers:
 | **Google LLC — Identity Services** | Only invoked **if** you choose "Sign in with Google": your Google-verified email, name, profile picture | United States | Sign-in |
 | **YouTube (embedded player)** | We embed videos using `youtube-nocookie.com`. YouTube may receive your IP and basic device metadata only after you press play. | United States / Google infrastructure | Video playback |
 | **Laxmi Solutions — ls-judge** (`runtimes.laxmi.solutions`) | Your code when you run or submit, and the verdict it returns | **ap-south-1 (Mumbai, India)** | Code execution sandbox |
-| **Laxmi Solutions — identity service** (`ls-judge-auth.laxmi.solutions`) | Your email, password hash, Google profile, session metadata | **ap-south-1 (Mumbai, India)** | Account & authentication |
-| **Cloudflare, Inc. — Turnstile** | Only on the sign-in, sign-up, guest, password-reset, verification and password-change forms: your IP address and browser and device signals used to tell people from automated bots | United States / Cloudflare's global network | Preventing fake accounts, credential stuffing and e-mail abuse |
-| **Google LLC — AdSense** | Your IP address, user-agent, interactions with the ads on this site, and (if you have accepted Google's cookies elsewhere) your Google advertising profile | United States / Google infrastructure | Serving contextual and personalised advertisements that fund the Service |
+| **Laxmi Solutions — identity service** (`ls-judge-auth.laxmi.solutions`) | Your email, password hash, Google profile, session records, your date of birth (checked and discarded) and the age-check result | **ap-south-1 (Mumbai, India)** | Account & authentication |
+| **Cloudflare, Inc. — Turnstile** | Only on the website's sign-in, sign-up, guest, password-reset, verification and password-change forms: your IP address and browser and device signals used to tell people from automated bots | United States / Cloudflare's global network | Preventing fake accounts, credential stuffing and e-mail abuse |
+| **Google LLC — AdSense** (website) | Your IP address, user-agent, the page you are on, interactions with the ads on this site, and — only where personalised ads are allowed (Section 6a) — your Google advertising profile | United States / Google infrastructure | Serving the advertisements that fund the Service |
+| **Google LLC — AdMob** and its consent tools (Android app) | Device and app information, IP address, ad interactions, and — only where personalised ads are allowed (Section 6b) — the advertising ID | United States / Google infrastructure | Serving the advertisements that fund the Service, and asking for consent where required |
 
 Where a provider is outside India, we rely on the Central Government's permissions under DPDPA Section 16 and on each provider's standard contractual protections for cross-border transfer. We do not transfer personal data to any country or territory notified by the Central Government as restricted.
 
@@ -140,29 +185,33 @@ Where a provider is outside India, we rely on the Central Government's permissio
 
 ---
 
-## 6a. Advertising via Google AdSense
+## 6a. Advertising on the Website (Google AdSense)
 
-Code Sprout displays third-party advertisements via **Google AdSense** (publisher ID `pub-4715945578201106`) to help cover hosting, judge-execution and bandwidth costs for a service we offer free.
+The website displays third-party advertisements via **Google AdSense** (publisher ID `pub-4715945578201106`) to help cover hosting, judge-execution and bandwidth costs for a service we offer free.
 
 ### What Google receives
 
-When an ad renders on a page you visit, Google receives: your IP address, user-agent, the URL of the current page, and — if you have Google's advertising cookies — identifiers from your Google advertising profile. Google uses these to pick which ad to show you.
+When an ad renders on a page you visit, Google receives: your IP address, user-agent, the URL of the current page, and — where personalised ads are allowed and you have Google's advertising cookies — identifiers from your Google advertising profile. Google uses these to pick which ad to show you.
 
 ### Cookies set by AdSense
 
-AdSense sets its own cookies and uses the Interest-Based Advertising framework. These cookies are **third-party**, set under `*.google.com` and `*.doubleclick.net`, and are **not** read by us. They are used for ad frequency capping, click measurement, and (unless you opt out) personalisation.
+AdSense sets its own cookies. These cookies are **third-party**, set under `*.google.com` and `*.doubleclick.net`, and are **not** read by us. They are used for ad frequency capping, click measurement, and, where personalised ads are allowed, personalisation.
+
+### When ads are non-personalised
+
+We ask Google for **non-personalised ads** on every page you view in a browser where either of these is true:
+
+- someone confirmed an age of **13 to 17** at our age step in this browser (Section 2.2) — this stays in the browser's local storage, even after signing out, until you clear the site's data; or
+- you are signed in to an account with the **MINOR** age band.
+
+Otherwise, Google decides whether to personalise ads using your Google ad settings. **If you are under 18, please complete the age step or sign in so that we can ask for non-personalised ads.**
 
 ### How to opt out of personalised ads
 
-- **This site, immediately:** append `?ab=0` to any URL and the next page view opts you out for the session, or
-- **Everywhere Google serves ads:** [Google Ads Settings](https://adssettings.google.com/) → "Personalised ads" → off, or
-- **In the EU / UK / Swiss consent flow:** the IAB TCF prompt we show on first visit lets you decline personalisation; your choice persists via a first-party cookie.
+- **Everywhere Google serves ads:** [Google's My Ad Center](https://myadcenter.google.com/) or [Google Ads Settings](https://adssettings.google.com/) → "Personalised ads" → off.
+- **Clearing cookies** removes Google's advertising cookies from your browser.
 
-Non-personalised ads still show, but they are chosen only from the current page's content, not from your Google ad profile.
-
-### Children
-
-Any session we have reason to believe is from a child (because the signed-in account self-declared under 18, or the device opts in to Chrome's child-safe browsing) is served ads in **non-personalised mode** regardless of the above.
+Non-personalised ads still show, but they are chosen from the current page's content, not from your Google ad profile.
 
 ### Full policy
 
@@ -170,18 +219,34 @@ Google's own policy on how AdSense uses the data it collects is at [https://poli
 
 ---
 
+## 6b. Advertising in the Android App (Google AdMob)
+
+The Android app shows ads through **Google AdMob**: banner ads, full-screen ads between screens (not in the first day after installing, not in the first minutes of a session, and a limited number a day) and ads when you return to the app after a while. It does not show rewarded or native ads, and no other ad network is used. Every ad is rated at most **PG**.
+
+| Age band | Treatment sent to AdMob | Personalisation |
+|---|---|---|
+| **MINOR**, or not known (for example, signed out without completing the age step) | Treatment for teens | **Off** — non-personalised ads only |
+| **ADULT** | No age restriction | Your consent choices decide |
+
+If either this phone or your account says MINOR, the app treats you as MINOR. If your age band changes, ads already loaded are discarded.
+
+**Consent.** The app uses Google's consent tools (the User Messaging Platform). Where consent is required (for example in the EEA, UK and Switzerland), Google's consent form appears, and **Settings → Ad privacy choices** lets you change your choice. On Android you can also reset or delete your advertising ID in your device settings.
+
+---
+
 ## 7. Your Rights (DPDPA Sections 11–14)
 
-As a Data Principal, you have the following rights. All of them can be exercised directly in the website, except where noted:
+As a Data Principal, you have the following rights. Most of them can be exercised directly in the Service, except where noted:
 
 | Right | How to exercise it |
 |---|---|
 | **Access** — a summary of the personal data we hold about you | Sign in → **Settings → Account** (your profile, email, created date). Email the Grievance Officer for a full export. |
-| **Correction** of personal data that is inaccurate | Sign in → **Settings → Profile** (display name, handle, bio, avatar). To correct your email, email the Grievance Officer. |
-| **Erasure** — delete your account and personal data | Sign in → **Settings → Account → Delete account**. If you cannot sign in, use the pre-login form at [/delete-my-data](https://code-sprout.laxmi.solutions/delete-my-data). |
+| **Correction** of personal data that is inaccurate | Sign in → **Settings → Profile** (display name, handle, bio, avatar). To correct your email, email the Grievance Officer. If your age band is wrong, update it as described in Section 2.2 or email the Grievance Officer. |
+| **Erasure** — delete your account and personal data | Sign in → **Settings → Account → Delete account** on the website, or **Settings → Delete account** in the app. If you cannot sign in, use the pre-login form at [/delete-my-data](https://code-sprout.laxmi.solutions/delete-my-data). |
 | **Nomination** — appoint someone to exercise your rights on your death or incapacity | Email the Grievance Officer with the nominee's email address and a signed declaration. |
 | **Grievance redressal** — raise a complaint about how we handled your data | See Section 13. |
-| **Withdraw consent** | Delete your account (above). Withdrawal of consent does not affect the lawfulness of processing done before withdrawal. |
+| **Withdraw consent** | Delete your account (above). A parent or guardian can withdraw their consent for a user under 18 by contacting the Grievance Officer; we then delete the account. Withdrawal of consent does not affect the lawfulness of processing done before withdrawal. |
+| **Personalised ads** | See Sections 6a and 6b. |
 
 We will acknowledge every rights request without undue delay and respond within statutory timelines. We may ask you to verify your email before acting on a request to prevent impersonation.
 
@@ -191,12 +256,26 @@ We will acknowledge every rights request without undue delay and respond within 
 
 | Data | Retention |
 |---|---|
-| Account record (email, password hash, profile) | Until you delete your account. After deletion, within 30 days we wipe or anonymise your profile; authored content is credited to "Former member" (we do not re-attribute it) or deleted at your request. |
+| Account record (email, password hash, profile) | Until you delete your account. Deletion at the identity service is immediate; within 30 days our other services wipe or anonymise your profile; authored content is credited to "Former member" (we do not re-attribute it) or deleted at your request. |
+| Guest account | Deleted automatically after **7 days** without use, or when you delete it. |
+| Account of someone we have banned | The account's data on Code Sprout is erased; the identity service keeps the email address and username while the ban stands, so the account cannot simply be registered again. |
+| Date of birth | **Not kept**: checked and discarded. |
+| Age-check result | Until you delete your account. |
+| Age band (MINOR / ADULT) and when it was declared | Until you delete your account. |
+| Guardian-consent records (once they are recorded, Section 5) | While the account exists, then **1 year** after it is deleted. |
+| Age answers in your browser or the app | The "confirmed 13 to 17" flag in the browser stays until you clear the site's data; a pending sign-up's age band, email and username are used for up to **7 days**. |
+| Session records | Until you sign out, or **30 days** after the session was last used. |
 | Submissions and submission history | Until you delete your account. Individual submissions can be deleted earlier from your submission list. |
 | Private notes and bookmarks | Deleted immediately on account deletion. |
-| Access logs | Approximately **30 days** on rolling daily files, then rotated out automatically. |
-| Audit records of account changes and deletions | **12 months**, so we can respond to disputes and investigations. |
-| Email delivery metadata (SES) | Per Amazon SES retention — typically a few days of deliverability logs. |
+| Reading progress | Deleted after **1 year** without change, and on account deletion. |
+| Notifications shown to you on the Service | **90 days**. |
+| Copies of your data we prepare for you | **7 days**. |
+| View and share counting keys | **30 minutes** (views) or **1 hour** (shares); only totals are kept. |
+| Server logs | Rotated out automatically as new logs are written. We do not yet apply a fixed time limit to them, and we do not archive them. |
+| Audit records of your own account requests (deleting your account, asking for a copy of your data) | **12 months**, so we can respond to disputes and investigations. |
+| Audit records of actions our team takes on your account (for example removing a handle, granting or removing a badge or role, deciding a report about you, or viewing your data to help you) | **2 years** (removed in monthly batches, so up to a month longer), with your account ID and — for a removed handle — the old handle and the staff member's note. These records are **not deleted when you delete your account**. |
+| Emails we send (in our mail queue, with your address and the message) | **7 days** after sending, or **30 days** if sending failed. |
+| Backups | Database backups are kept for about **14 days**, so deleted data can remain in them until they are overwritten. |
 
 We do not retain personal data for longer than needed for the purpose it was collected.
 
@@ -210,7 +289,7 @@ We do not retain personal data for longer than needed for the purpose it was col
 - All traffic between you and the Service is over **HTTPS** with HSTS enforced.
 - Code submissions are executed inside **isolated Firecracker microVMs** on ls-judge, not on shared machines.
 - The public bucket is served only through a CloudFront distribution; the private bucket (test sets, checkers, archived revisions) is reachable only via time-limited presigned URLs we mint for authorised actions.
-- Access to production data is limited to the Laxmi Solutions operations team.
+- Access to production data is limited to the people who operate the Service for Laxmi Solutions, and actions our team takes on users' accounts are recorded in an audit log.
 - Our APIs are rate-limited per IP and per account; abusive traffic is blocked at the edge.
 
 No system is perfectly secure. If a breach of your personal data occurs, we will notify you and the Data Protection Board of India without unreasonable delay, as required by DPDPA Section 8(6).
@@ -219,14 +298,18 @@ No system is perfectly secure. If a breach of your personal data occurs, we will
 
 ## 10. Cookies and Local Storage
 
-We use a small number of **first-party** cookies and `localStorage` entries, all strictly for site function:
+On the website we use a small number of **first-party** cookies and browser-storage entries, all strictly for site function:
 
-- **Session cookie** — a short-lived JWT that keeps you signed in.
-- **Theme preference** — remembers whether you chose light or dark mode.
+- **Sign-in cookies** (`cs_at`, `cs_exp`, `cs_rt`, `cs_rf`) — keep you signed in: a short-lived access token and its expiry, a refresh token that lasts up to 30 days, and a marker that lasts one minute after a failed refresh. All are HttpOnly.
+- **Language** (`cs_lang`) — remembers the interface language you chose, for up to a year.
 - **Anonymous browser id (`cs_cid`)** — a random value set on your first visit and kept for up to 400 days. It is not linked to your account, contains no personal details and cannot be read by page scripts (HttpOnly). We use it only to apply rate limits fairly and to count a page view once per reader when many people share one network address, as on mobile networks. Clearing your cookies removes it; the site works without it.
+- **Theme and editor preferences** — remember whether you chose light or dark mode, and your editor settings.
 - **Draft and editor state** — your in-progress code and article drafts, stored in `localStorage` so you don't lose work if your tab reloads.
+- **Age step** (`cs:age`, `cs:ads` in `localStorage`, and a refusal flag in `sessionStorage` for the current tab) — described in Section 2.2.
 
-In addition, Google AdSense (Section 6a) sets its own **third-party cookies** under `*.google.com` and `*.doubleclick.net` to cap ad frequency and (unless you opt out) personalise ads. Google Identity Services sets its own cookies only while the sign-in widget is open. Cloudflare Turnstile runs in its own frame from `challenges.cloudflare.com`, only on the account forms listed in Section 2.3. We do not use Cloudflare's clearance cookie.
+In addition, Google AdSense (Section 6a) sets its own **third-party cookies** under `*.google.com` and `*.doubleclick.net` to cap ad frequency and, where allowed, personalise ads. Google Identity Services sets its own cookies only while the sign-in widget is open. Cloudflare Turnstile runs in its own frame from `challenges.cloudflare.com`, only on the account forms listed in Section 2.4. We do not use Cloudflare's clearance cookie.
+
+What the Android app stores on your phone is described in Section 2.5.
 
 ---
 
@@ -235,6 +318,7 @@ In addition, Google AdSense (Section 6a) sets its own **third-party cookies** un
 - Content you publish through the Studio (articles, problems, videos) is intended to be public and is attributed to your profile.
 - Comments you post are public and attributed to your profile.
 - Private notes, submissions, bookmarks, and reports are visible only to you (and, for reports, to our moderation team).
+- **Users under 18 (MINOR) have no public profile**, and their handle is not shown in bylines on their content and comments. The same applies to a handle last set from OmniLearn.
 
 Nothing you have **not** chosen to publish is shown on your public profile.
 
@@ -244,17 +328,28 @@ Nothing you have **not** chosen to publish is shown on your public profile.
 
 We may update this Policy from time to time. We publish every version at `legal.laxmi.solutions/code-sprout/privacy-policy`. Material changes will be notified by email to the address on your account at least 7 days before they take effect, and the previous version remains accessible under a dated archive URL.
 
+**What changed on January 8, 2027:**
+
+- Accounts are open from age **13**, with a date-of-birth check that keeps only the result, and users aged 13 to 17 need a parent's or guardian's permission, confirmed with a checkbox (Sections 2.2 and 5).
+- The Policy now covers the **Code Sprout Android app** and its **Google AdMob** ads (Sections 2.5 and 6b).
+- Ads are non-personalised for users under 18 on the website and in the app, and we describe exactly when that applies (Sections 6a and 6b). We removed two statements that were wrong: there is no `?ab=0` opt-out link and no detection of Chrome's child-safe browsing.
+- Public profiles of users under 18 are hidden (Section 11).
+- The operator and Data Fiduciary is named, and the Grievance Officer is a named person (Sections 1 and 13).
+- Retention is corrected: server logs, audit records (12 months for your own account requests, 2 years for actions our team takes on your account), the mail queue, sessions, guests, backups and new kinds of data (Section 8).
+- We say plainly which DPDPA duties we do not yet meet.
+
 ---
 
 ## 13. Grievance Officer (DPDPA Section 11)
 
 If you have a question, concern, or complaint about how we handle your personal data — or if you want to exercise any of the rights in Section 7 — please contact our Grievance Officer:
 
-- **Grievance Officer:** Operator — Laxmi Solutions
+- **Data Fiduciary:** `{{OWNER_NAME}}`, trading as Laxmi Solutions
+- **Grievance Officer:** `{{OWNER_NAME}}`
 - **Email:** [laxmi.solutions.2025@gmail.com](mailto:laxmi.solutions.2025@gmail.com)
-- **Postal address:** available on written request to the email above
+- **Postal address:** `{{POSTAL_ADDRESS}}`
 
-We will acknowledge your grievance within 48 hours and respond within statutory timelines (currently 30 days). If you are not satisfied with our response, you may escalate to the **Data Protection Board of India** at the address published on the Board's website.
+We will acknowledge your grievance within 48 hours and respond within one month (or the shorter time the law requires). If you are not satisfied with our response, you may escalate to the **Data Protection Board of India** at the address published on the Board's website.
 
 ---
 
